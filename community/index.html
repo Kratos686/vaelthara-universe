@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11100f">
+  <meta name="description" content="Join the Vælthara reader community. Share theories, discuss the universe, vote in polls, and choose a favorite character.">
+  <meta name="content-api-base" content="">
+  <title>Reader Community — Vælthara</title>
+  <link rel="icon" href="../assets/images/sigil.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/site.css">
+  <link rel="stylesheet" href="../css/community.css">
+  <script src="../js/content-api.js" defer></script>
+  <script src="../js/community.js" defer></script>
+</head>
+<body class="community-page-vars">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="../index.html" aria-label="Vælthara home">
+        <span class="brand__mark" aria-hidden="true">V</span>
+        <span class="brand__name">VÆLTHARA</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="../world/">The world</a>
+        <a href="../characters/">Characters</a>
+        <a href="../lore/">Lore archive</a>
+        <a href="../publications/">The comic</a>
+        <a href="index.html" aria-current="page">Community</a>
+      </nav>
+      <a class="header-link" href="../index.html#newsletter">Release notes <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="community-hero" aria-labelledby="community-title">
+      <div class="community-hero__inner page-width">
+        <p class="eyebrow"><span class="eyebrow__rule"></span> Vælthara · Reader community</p>
+        <h1 id="community-title">A world is made<br>of <em>many voices.</em></h1>
+        <p>Share a theory, join a discussion, and help choose a favorite character. Reader submissions are reviewed before they appear publicly.</p>
+        <p class="community-status" data-community-status role="status" aria-live="polite">
+          The reader community is not connected in this static preview. No account or post data will be sent.
+        </p>
+      </div>
+    </section>
+
+    <section class="community-section page-width" aria-labelledby="account-title">
+      <div class="community-section__heading">
+        <p class="eyebrow"><span class="eyebrow__rule"></span> Reader account</p>
+        <h2 id="account-title">Enter the <em>conversation.</em></h2>
+      </div>
+      <div class="community-account" data-auth-panel>
+        <div class="community-account__forms" data-auth-forms>
+          <form class="community-form" data-register-form>
+            <h3>Create an account</h3>
+            <p>A verification email is required before you can post or vote.</p>
+            <fieldset data-community-controls disabled>
+              <label>Username
+                <input name="username" type="text" minlength="3" maxlength="30" autocomplete="username" required>
+              </label>
+              <label>Email address <span class="private-note">never shown publicly</span>
+                <input name="email" type="email" maxlength="254" autocomplete="email" required>
+              </label>
+              <label>Password
+                <input name="password" type="password" minlength="12" maxlength="128" autocomplete="new-password" required>
+              </label>
+              <button class="button button--gold" type="submit">Request account</button>
+            </fieldset>
+            <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+          </form>
+
+          <form class="community-form" data-login-form>
+            <h3>Sign in</h3>
+            <p>Only verified reader accounts can participate.</p>
+            <fieldset data-community-controls disabled>
+              <label>Username
+                <input name="username" type="text" autocomplete="username" required>
+              </label>
+              <label>Password
+                <input name="password" type="password" autocomplete="current-password" required>
+              </label>
+              <button class="button button--outline" type="submit">Sign in</button>
+            </fieldset>
+            <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+          </form>
+
+          <form class="community-form" data-resend-form>
+            <h3>Resend verification</h3>
+            <p>Request another one-time activation link if your previous message expired.</p>
+            <fieldset data-community-controls disabled>
+              <label>Email address
+                <input name="email" type="email" maxlength="254" autocomplete="email" required>
+              </label>
+              <button class="button button--quiet" type="submit">Resend link</button>
+            </fieldset>
+            <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="community-account__profile" data-profile-panel hidden>
+          <div class="community-account__welcome">
+            <p class="eyebrow">Signed in</p>
+            <h3 data-profile-greeting>Reader</h3>
+            <button class="button button--quiet" type="button" data-sign-out>Sign out</button>
+          </div>
+          <form class="community-form" data-profile-form>
+            <h3>Reader profile</h3>
+            <fieldset data-community-controls disabled>
+              <label>Public display name
+                <input name="display_name" maxlength="60" required>
+              </label>
+              <label>About you
+                <textarea name="biography" maxlength="400" rows="3"></textarea>
+              </label>
+              <label class="checkbox-label">
+                <input name="is_public" type="checkbox">
+                Show my display name and bio in the public reader directory
+              </label>
+              <button class="button button--gold" type="submit">Save profile</button>
+            </fieldset>
+            <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="community-section page-width" aria-labelledby="vote-title">
+      <div class="community-section__heading">
+        <p class="eyebrow"><span class="eyebrow__rule"></span> Reader choice</p>
+        <h2 id="vote-title">Choose a <em>favorite.</em></h2>
+        <p>Each account may keep one character vote and change it later. Results include only proposed characters currently published to the archive.</p>
+      </div>
+      <div class="community-panel">
+        <form class="community-form character-vote-form" data-character-vote-form>
+          <label for="character-vote">Choose a character</label>
+          <fieldset data-community-controls disabled>
+            <select id="character-vote" name="character_id" required>
+              <option value="">Loading characters…</option>
+            </select>
+            <button class="button button--gold" type="submit">Save my vote</button>
+          </fieldset>
+          <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+        </form>
+        <ol class="vote-results" data-character-vote-results aria-label="Character vote totals"></ol>
+      </div>
+    </section>
+
+    <section class="community-section page-width" aria-labelledby="poll-title">
+      <div class="community-section__heading">
+        <p class="eyebrow"><span class="eyebrow__rule"></span> The reader's ballot</p>
+        <h2 id="poll-title">Open <em>polls.</em></h2>
+      </div>
+      <div class="community-polls" data-poll-list>
+        <p class="community-empty">Polls will appear when an administrator publishes them.</p>
+      </div>
+    </section>
+
+    <section class="community-section page-width" aria-labelledby="feed-title">
+      <div class="community-section__heading">
+        <p class="eyebrow"><span class="eyebrow__rule"></span> From the archive</p>
+        <h2 id="feed-title">The open <em>conversation.</em></h2>
+        <p>Only approved theories and discussions are shown here. New submissions remain private while they are reviewed.</p>
+      </div>
+      <div class="community-feed" data-community-feed>
+        <p class="community-empty">No approved reader discussions have been published yet.</p>
+      </div>
+      <form class="community-form community-post-form" data-post-form>
+        <h3>Offer a theory or start a discussion</h3>
+        <fieldset data-community-controls disabled>
+          <label>Post type
+            <select name="kind" required>
+              <option value="FAN_THEORY">Fan theory</option>
+              <option value="DISCUSSION">Discussion</option>
+            </select>
+          </label>
+          <label>Title
+            <input name="title" minlength="5" maxlength="140" required>
+          </label>
+          <label>Your contribution
+            <textarea name="body" minlength="20" maxlength="4000" rows="5" required></textarea>
+          </label>
+          <button class="button button--gold" type="submit">Submit for review</button>
+        </fieldset>
+        <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="community-section page-width" aria-labelledby="readers-title">
+      <div class="community-section__heading">
+        <p class="eyebrow"><span class="eyebrow__rule"></span> By choice</p>
+        <h2 id="readers-title">Public reader <em>profiles.</em></h2>
+        <p>Only readers who opt in are listed. Email addresses, usernames, and account details are never included.</p>
+      </div>
+      <div class="reader-directory" data-reader-directory>
+        <p class="community-empty">No public profiles have been shared yet.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width site-footer__inner">
+      <a class="brand" href="../index.html" aria-label="Vælthara home">
+        <span class="brand__mark" aria-hidden="true">V</span>
+        <span class="brand__name">VÆLTHARA</span>
+      </a>
+      <p>Thoughtful theories. Respectful discussion. A shared world.</p>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="../index.html#contact">Contact</a>
+        <a href="../index.html#privacy">Privacy</a>
+        <a href="../index.html#legal">Legal</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

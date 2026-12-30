@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11100f">
+  <meta name="description" content="Explore proposed locations in the Vælthara universe on an illustrative, provisional atlas.">
+  <meta name="content-api-base" content="">
+  <title>World Atlas — Vælthara</title>
+  <link rel="icon" href="../assets/images/sigil.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/site.css">
+  <link rel="stylesheet" href="../css/exploration.css">
+  <script src="../js/content-api.js" defer></script>
+  <script src="../js/exploration.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="../index.html" aria-label="Vælthara home">
+        <span class="brand__mark" aria-hidden="true">V</span>
+        <span class="brand__name">VÆLTHARA</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">The world</a>
+        <a href="../characters/">Characters</a>
+        <a href="../lore/">Lore archive</a>
+        <a href="../publications/">The comic</a>
+        <a href="../community/">Community</a>
+      </nav>
+      <a class="header-link" href="../index.html">Return home <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="exploration-hero" aria-labelledby="world-title">
+      <div class="page-width">
+        <p class="eyebrow"><span class="eyebrow__rule"></span> Vælthara · Provisional atlas</p>
+        <h1 id="world-title">The lands<br><em>between.</em></h1>
+        <p>Five proposed names. No official geography yet. Select a marker to explore what is known — and what remains unwritten.</p>
+      </div>
+      <span class="exploration-hero__sigil" aria-hidden="true">V</span>
+    </section>
+
+    <section class="atlas-section" aria-labelledby="atlas-heading">
+      <div class="page-width">
+        <div class="atlas-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__rule"></span> First cartographic study</p>
+            <h2 id="atlas-heading">A realm in outline.</h2>
+          </div>
+          <p>Illustrative placeholder · not to scale · positions do not establish canon.</p>
+        </div>
+        <p class="atlas-status" data-map-status role="status" aria-live="polite">Loading proposed locations…</p>
+        <div class="atlas-layout">
+          <div class="atlas-map" role="group" aria-label="Illustrative map with clickable proposed location markers">
+            <svg class="atlas-map__drawing" viewBox="0 0 1000 680" aria-hidden="true" focusable="false">
+              <path class="atlas-map__land" d="m105 174 72-57 83 21 44-48 109 26 48-38 101 35 40-28 92 44 48-14 66 64-25 64 37 58-43 50 25 79-79 51-51 64-107-28-67 36-78-37-95 34-65-57-90 11-27-80-64-33 34-70-34-72 47-49Z"/>
+              <path class="atlas-map__contour" d="m170 185 70-41 64 17 42-38 82 22 47-30 72 26m-329 98 67-35 77 17 53-38 77 18 42-24 80 20m-366 88 57-28 68 13 40-26 76 17 51-20 66 25m-323 83 69-22 60 18 60-29 75 20 57-17 63 26m-297 84 54-22 54 18 57-25 65 21m95-318 47 35 20 54-23 42 39 61-19 59m-215-223 30 55-16 45 37 37-8 71m-202-246 27 52-14 48 30 43-12 73"/>
+              <path class="atlas-map__river" d="m442 152 19 53-28 43 23 62-34 47 17 61-35 45 12 70"/>
+              <path class="atlas-map__coast" d="m105 174 72-57 83 21 44-48 109 26 48-38 101 35 40-28 92 44 48-14 66 64-25 64 37 58-43 50 25 79-79 51-51 64-107-28-67 36-78-37-95 34-65-57-90 11-27-80-64-33 34-70-34-72 47-49Z"/>
+              <path class="atlas-map__compass" d="m865 105 0 86m-21-43h42m-21-31 13 31-13 31-13-31Z"/>
+            </svg>
+            <div class="atlas-map__markers" data-map-markers></div>
+            <span class="atlas-map__stamp">PROVISIONAL<br>ATLAS</span>
+          </div>
+          <aside class="location-panel" aria-labelledby="location-name">
+            <p class="eyebrow">Selected proposal</p>
+            <p class="location-panel__index" data-location-index-label>LOCATION 01</p>
+            <h3 id="location-name" data-location-name>AETHORIA</h3>
+            <p class="location-panel__description" data-location-description>The Ancient Peaceful Realm</p>
+            <p class="location-panel__note">Proposed description only. Territory boundaries and history are not established.</p>
+            <div class="location-panel__facts">
+              <section>
+                <h4>Territory</h4>
+                <p data-location-territory>No approved territorial details.</p>
+              </section>
+              <section>
+                <h4>Important locations</h4>
+                <ul data-location-sites><li>Not announced.</li></ul>
+              </section>
+              <section>
+                <h4>Historical events</h4>
+                <ul data-location-events><li>Not announced.</li></ul>
+              </section>
+              <section>
+                <h4>Faction territories</h4>
+                <ul data-location-factions><li>Not announced.</li></ul>
+              </section>
+            </div>
+            <nav class="location-index" aria-label="Choose a proposed location" data-location-index></nav>
+          </aside>
+        </div>
+        <p class="atlas-footnote">The map illustration and marker positions are temporary placeholders. They do not represent official borders, distances, or historical routes.</p>
+      </div>
+    </section>
+
+    <section class="exploration-links">
+      <div class="page-width exploration-links__inner">
+        <div>
+          <p class="eyebrow"><span class="eyebrow__rule"></span> Follow the record</p>
+          <h2>Names are only<br><em>the beginning.</em></h2>
+        </div>
+        <a class="button button--outline" href="../lore/">Enter the lore archive <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width">
+      <div class="site-footer__main">
+        <a class="brand brand--footer" href="../index.html" aria-label="Vælthara home">
+          <span class="brand__mark" aria-hidden="true">V</span>
+          <span class="brand__name">VÆLTHARA</span>
+        </a>
+        <p class="site-footer__line">A universe still becoming.</p>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="../index.html#contact">Contact</a>
+          <a href="../index.html#privacy">Privacy</a>
+          <a href="../index.html#legal">Legal</a>
+        </nav>
+      </div>
+      <div class="site-footer__bottom">
+        <span>© 2026 VÆLTHARA</span>
+        <span>THE AWAKENING IS IN DEVELOPMENT</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

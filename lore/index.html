@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11100f">
+  <meta name="description" content="Search the public Vælthara lore archive. Unreleased canon is not included in this prototype.">
+  <meta name="content-api-base" content="">
+  <title>Lore Archive — Vælthara</title>
+  <link rel="icon" href="../assets/images/sigil.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/site.css">
+  <link rel="stylesheet" href="../css/exploration.css">
+  <script src="../js/content-api.js" defer></script>
+  <script src="../js/exploration.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="../index.html" aria-label="Vælthara home">
+        <span class="brand__mark" aria-hidden="true">V</span>
+        <span class="brand__name">VÆLTHARA</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="../world/">The world</a>
+        <a href="../characters/">Characters</a>
+        <a href="index.html" aria-current="page">Lore archive</a>
+        <a href="../publications/">The comic</a>
+        <a href="../community/">Community</a>
+      </nav>
+      <a class="header-link" href="../index.html">Return home <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="exploration-hero exploration-hero--lore" aria-labelledby="lore-title">
+      <div class="page-width">
+        <p class="eyebrow"><span class="eyebrow__rule"></span> Vælthara · Public record</p>
+        <h1 id="lore-title">What time<br><em>has not told.</em></h1>
+        <p>A growing index for approved histories, civilisations, mythology, and discoveries. Unreleased canon is not sent to this page.</p>
+      </div>
+      <span class="exploration-hero__sigil" aria-hidden="true">V</span>
+    </section>
+
+    <section class="lore-section" aria-label="Public lore entries">
+      <div class="page-width">
+        <div class="lore-toolbar">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__rule"></span> The public archive</p>
+            <h2>Fragments, when approved.</h2>
+          </div>
+          <p>Search and open a public record. Restricted or unrevealed material is intentionally absent from this static prototype.</p>
+        </div>
+        <div class="lore-controls">
+          <div>
+            <label for="lore-search">Search public records</label>
+            <input id="lore-search" type="search" placeholder="Search title or text" autocomplete="off" data-lore-search>
+          </div>
+          <div>
+            <label for="lore-category">Record category</label>
+            <select id="lore-category" data-lore-category>
+              <option value="">All categories</option>
+              <option value="Ancient history">Ancient history</option>
+              <option value="Civilisations">Civilisations</option>
+              <option value="Wars">Wars</option>
+              <option value="Mythology">Mythology</option>
+              <option value="Entity classifications">Entity classifications</option>
+              <option value="Ancient discoveries">Ancient discoveries</option>
+              <option value="Historical records">Historical records</option>
+              <option value="Classified documents">Classified documents</option>
+              <option value="Archive status">Archive status</option>
+            </select>
+          </div>
+        </div>
+        <p class="lore-count" data-lore-count role="status" aria-live="polite">Loading public records…</p>
+        <div class="lore-entry-list" data-lore-list></div>
+        <p class="lore-empty" data-lore-empty hidden>No public records match that search. Restricted or unrevealed records are not listed here.</p>
+        <p class="lore-security-note">Only approved public entries belong in this static dataset. Server-backed restricted material must be filtered before any public response is created.</p>
+        <noscript><p class="lore-error">Enable JavaScript to search and open archive entries.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width">
+      <div class="site-footer__main">
+        <a class="brand brand--footer" href="../index.html" aria-label="Vælthara home">
+          <span class="brand__mark" aria-hidden="true">V</span>
+          <span class="brand__name">VÆLTHARA</span>
+        </a>
+        <p class="site-footer__line">A universe still becoming.</p>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="../index.html#contact">Contact</a>
+          <a href="../index.html#privacy">Privacy</a>
+          <a href="../index.html#legal">Legal</a>
+        </nav>
+      </div>
+      <div class="site-footer__bottom">
+        <span>© 2026 VÆLTHARA</span>
+        <span>THE AWAKENING IS IN DEVELOPMENT</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

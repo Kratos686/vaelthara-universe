@@ -1,0 +1,11 @@
+[
+  {
+    "id": "archive-status",
+    "title": "Public archive status",
+    "category": "Archive status",
+    "summary": "The public lore archive is being prepared.",
+    "content": "No canon-approved historical or mythological records have been released in this prototype. This is an editorial status notice, not an in-universe event or claim.",
+    "visibility": "public",
+    "source_type": "editorial_notice"
+  }
+]
