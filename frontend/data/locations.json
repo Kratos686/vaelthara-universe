@@ -1,0 +1,57 @@
+[
+  {
+    "id": "aethoria",
+    "name": "AETHORIA",
+    "description": "The Ancient Peaceful Realm",
+    "map_position": { "x": 18, "y": 40 },
+    "territory_description": null,
+    "important_locations": [],
+    "historical_events": [],
+    "faction_territories": [],
+    "proposed": true
+  },
+  {
+    "id": "noxaris",
+    "name": "NØXARIS",
+    "description": "The Forbidden Territory",
+    "map_position": { "x": 74, "y": 26 },
+    "territory_description": null,
+    "important_locations": [],
+    "historical_events": [],
+    "faction_territories": [],
+    "proposed": true
+  },
+  {
+    "id": "thalveran",
+    "name": "THAL'VERAN",
+    "description": "The Lost Kingdom",
+    "map_position": { "x": 44, "y": 51 },
+    "territory_description": null,
+    "important_locations": [],
+    "historical_events": [],
+    "faction_territories": [],
+    "proposed": true
+  },
+  {
+    "id": "vorath",
+    "name": "VORATH",
+    "description": "The Battlefield of the Ancient War",
+    "map_position": { "x": 65, "y": 69 },
+    "territory_description": null,
+    "important_locations": [],
+    "historical_events": [],
+    "faction_territories": [],
+    "proposed": true
+  },
+  {
+    "id": "eldryss",
+    "name": "ELDRYSS",
+    "description": "The Sanctuary of the Entities",
+    "map_position": { "x": 25, "y": 78 },
+    "territory_description": null,
+    "important_locations": [],
+    "historical_events": [],
+    "faction_territories": [],
+    "proposed": true
+  }
+]

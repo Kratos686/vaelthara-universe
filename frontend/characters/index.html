@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11100f">
+  <meta name="description" content="Browse the proposed characters of the Vælthara dark-fantasy universe.">
+  <meta name="content-api-base" content="">
+  <title>Character Archive — Vælthara</title>
+  <link rel="icon" href="../assets/images/sigil.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/site.css">
+  <link rel="stylesheet" href="../css/characters.css">
+  <script src="../js/content-api.js" defer></script>
+  <script src="../js/characters.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="../index.html" aria-label="Vælthara home">
+        <span class="brand__mark" aria-hidden="true">V</span>
+        <span class="brand__name">VÆLTHARA</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="../world/">The world</a>
+        <a href="index.html" aria-current="page">Characters</a>
+        <a href="../lore/">Lore archive</a>
+        <a href="../publications/">The comic</a>
+        <a href="../community/">Community</a>
+        <a href="../index.html#journal">Field notes</a>
+      </nav>
+      <a class="header-link" href="../index.html">Return home <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="archive-hero" aria-labelledby="archive-title">
+      <div class="page-width">
+        <p class="eyebrow"><span class="eyebrow__rule"></span> Vælthara · Character archive</p>
+        <h1 id="archive-title">The names<br><em>that wait.</em></h1>
+        <p>First proposals from an unfinished universe. Search the roster; their histories remain unwritten until approved.</p>
+      </div>
+      <span class="archive-hero__sigil" aria-hidden="true">V</span>
+    </section>
+
+    <section class="archive-section" aria-label="Character roster">
+      <div class="page-width">
+        <div class="archive-toolbar">
+          <div class="archive-search">
+            <label for="character-search">Search the roster</label>
+            <input id="character-search" type="search" placeholder="Name or title" autocomplete="off" data-character-search>
+          </div>
+          <div class="archive-filter">
+            <label for="character-category">Proposed group</label>
+            <select id="character-category" data-character-category>
+              <option value="">All groups</option>
+              <option value="Ancient Entities">Ancient Entities</option>
+              <option value="Warriors">Warriors</option>
+              <option value="Invading Forces">Invading Forces</option>
+            </select>
+          </div>
+        </div>
+        <p class="archive-count" data-archive-count role="status" aria-live="polite">Loading the proposed roster…</p>
+        <div class="character-archive-grid" data-character-list aria-describedby="archive-note"></div>
+        <p class="archive-empty" data-archive-empty hidden>No proposed characters match those filters.</p>
+        <p class="archive-note" id="archive-note">Names, titles, and groups are initial proposals. Profiles are editable; no definitive backstory, powers, relationships, or historical events are established.</p>
+        <noscript><p class="archive-error">Enable JavaScript to search and open character profiles.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width">
+      <div class="site-footer__main">
+        <a class="brand brand--footer" href="../index.html" aria-label="Vælthara home">
+          <span class="brand__mark" aria-hidden="true">V</span>
+          <span class="brand__name">VÆLTHARA</span>
+        </a>
+        <p class="site-footer__line">A universe still becoming.</p>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="../index.html#contact">Contact</a>
+          <a href="../index.html#privacy">Privacy</a>
+          <a href="../index.html#legal">Legal</a>
+        </nav>
+      </div>
+      <div class="site-footer__bottom">
+        <span>© 2026 VÆLTHARA</span>
+        <span>THE AWAKENING IS IN DEVELOPMENT</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+backend/local.sqlite3
+backend/staticfiles/
+backend/media/
+.private-media/
+.pytest_cache/
+audio/epic_games_mixkit.mp3
+audio/narration_*.wav

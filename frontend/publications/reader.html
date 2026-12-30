@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11100f">
+  <meta name="description" content="Read public preview pages from Vælthara publications when they are released. No preview pages are currently available.">
+  <meta name="content-api-base" content="">
+  <title>Preview Reader — Vælthara</title>
+  <link rel="icon" href="../assets/images/sigil.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/site.css">
+  <link rel="stylesheet" href="../css/publications.css">
+  <script src="../js/content-api.js" defer></script>
+  <script src="../js/publications.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="../index.html" aria-label="Vælthara home">
+        <span class="brand__mark" aria-hidden="true">V</span>
+        <span class="brand__name">VÆLTHARA</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="../world/">The world</a>
+        <a href="../characters/">Characters</a>
+        <a href="../lore/">Lore archive</a>
+        <a href="index.html" aria-current="page">Publications</a>
+        <a href="../community/">Community</a>
+      </nav>
+      <a class="header-link" href="index.html">Catalogue <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main-content" class="reader-main" data-comic-reader>
+    <div class="page-width reader-top">
+      <a class="breadcrumbs__back" href="index.html">← Back to publications</a>
+      <p class="eyebrow"><span class="eyebrow__rule"></span> Public preview reader</p>
+      <h1 data-reader-title>Loading publication…</h1>
+      <p class="reader-status" data-reader-status role="status" aria-live="polite">Checking for public preview pages…</p>
+
+      <section class="reader-shell" data-reader-shell aria-label="Comic reader">
+        <div class="reader-toolbar" role="group" aria-label="Comic reader controls">
+          <button class="reader-control" type="button" data-previous-page aria-label="Previous page" aria-keyshortcuts="ArrowLeft" disabled>‹ <span>Previous</span></button>
+          <span class="reader-toolbar__spacer"></span>
+          <button class="reader-control" type="button" data-zoom-out aria-label="Zoom out" disabled>−</button>
+          <span class="reader-zoom" data-zoom-level>100%</span>
+          <button class="reader-control" type="button" data-zoom-in aria-label="Zoom in" disabled>+</button>
+          <button class="reader-control" type="button" data-reading-mode aria-pressed="false" disabled>Vertical scroll</button>
+          <button class="reader-control" type="button" data-fullscreen aria-pressed="false" disabled>Full screen</button>
+          <span class="reader-toolbar__spacer"></span>
+          <button class="reader-control" type="button" data-next-page aria-label="Next page" aria-keyshortcuts="ArrowRight" disabled><span>Next</span> ›</button>
+        </div>
+
+        <section class="reader-stage" data-reader-stage tabindex="0" aria-label="Comic preview pages">
+          <div class="reader-page-list" data-reader-page-list></div>
+          <div class="reader-empty" data-reader-empty>
+            <span class="reader-empty__sigil" aria-hidden="true">V</span>
+            <p class="eyebrow">Preview not yet available</p>
+            <h2>No pages have been published.</h2>
+            <p>The comic is still in development. Preview pages will appear here only after they are approved for public release.</p>
+          </div>
+        </section>
+
+        <div class="reader-progress" data-reader-progress-container hidden>
+          <progress max="100" value="0" data-reader-progress aria-label="Reading progress"></progress>
+          <p data-reader-progress-label>Page 0 of 0</p>
+        </div>
+        <p class="reader-help" data-reader-help>Page controls, zoom, full-screen, and keyboard navigation activate when public preview pages are available.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width">
+      <div class="site-footer__main">
+        <a class="brand brand--footer" href="../index.html" aria-label="Vælthara home">
+          <span class="brand__mark" aria-hidden="true">V</span>
+          <span class="brand__name">VÆLTHARA</span>
+        </a>
+        <p class="site-footer__line">A universe still becoming.</p>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="../index.html#contact">Contact</a>
+          <a href="../index.html#privacy">Privacy</a>
+          <a href="../index.html#legal">Legal</a>
+        </nav>
+      </div>
+      <div class="site-footer__bottom">
+        <span>© 2026 VÆLTHARA</span>
+        <span>THE AWAKENING IS IN DEVELOPMENT</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

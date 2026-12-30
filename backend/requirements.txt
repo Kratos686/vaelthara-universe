@@ -1,0 +1,7 @@
+Django>=5.2,<6.0
+django-axes>=7.0,<9.0
+django-ratelimit>=4.1,<5.0
+argon2-cffi>=23.1,<26.0
+Pillow>=11.0,<13.0
+dj-database-url>=2.2,<4.0
+psycopg[binary]>=3.2,<4.0
