@@ -989,7 +989,7 @@ class TrailerPainter:
             x=(WIDTH-(box[2]-box[0]))/2
             d.text((x,y),text,font=selected_font,fill=fill)
 
-        centered("COMING 1 JANUARY 2027",82,self.promo_heading_font,gold)
+        centered("COMING 3 JANUARY 2027",82,self.promo_heading_font,gold)
         d.line((390,145,890,145),fill=(156,116,69,fade),width=2)
         centered("THE AWAKENING OF VÆLTHARA",183,self.promo_title_font,ivory)
         centered("OFFICIAL COMIC RELEASE",287,self.promo_subtitle_font,gold)
